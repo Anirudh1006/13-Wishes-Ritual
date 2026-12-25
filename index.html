@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>13 Wishes — Trust the Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Celestial Background -->
+    <div class="sky-bg" aria-hidden="true">
+      <div class="sky-gradient"></div>
+      <div class="moon moon-halo"></div>
+      <canvas id="sky-canvas"></canvas>
+      <div class="horizon-mist"></div>
+    </div>
+
+    <!-- Top Navigation -->
+    <header class="topbar">
+      <button type="button" id="brand-btn" class="brand-btn">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">13 WISHES</span>
+          <span class="brand-sub">Trust the Universe</span>
+        </span>
+      </button>
+
+      <button type="button" id="ambient-btn" class="pill-btn" aria-label="Play ambient music">
+        <span id="ambient-icon">🔇</span>
+        <span id="ambient-label">Ambient Off</span>
+      </button>
+    </header>
+
+    <!-- Main View Mount -->
+    <main id="app" class="container"></main>
+
+    <!-- Native Confirmation Dialog -->
+    <dialog id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-desc">
+      <h1 id="reset-title" class="dialog-title">Reset Your 13 Wishes Ritual?</h1>
+      <p id="reset-desc" class="dialog-desc">
+        This will permanently erase your sealed bowl, burn history, and action plan so you can begin a new ritual from scratch.
+      </p>
+      <form method="dialog" class="dialog-actions">
+        <button value="cancel" autofocus class="btn-secondary">Keep My Ritual</button>
+        <button value="confirm" class="btn-danger">Yes, Reset Ritual</button>
+      </form>
+    </dialog>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
